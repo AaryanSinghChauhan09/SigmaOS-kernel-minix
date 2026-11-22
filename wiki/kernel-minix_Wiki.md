@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-kernel-minix Component Wiki
+# SigmaOS-kernel-minix Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-kernel-minix provides Minix 3 multiserver and reincarnation server integration for SigmaOS for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-kernel-minix provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-kernel-minix Abstraction
-- Fail-Fast on SigmaOS-kernel-minix Initialization Errors
-- Deterministic SigmaOS-kernel-minix Setup
-- Clear Abstraction Over SigmaOS-kernel-minix APIs
-- Composition over Inheritance for SigmaOS-kernel-minix extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-kernel-minix Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-kernel-minix Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-kernel-minix Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-kernel-minix APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-kernel-minix extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-kernel-minix follows a SigmaOS-kernel-minix pattern:
+SigmaOS-kernel-minix follows a SigmaOS-kernel-minix pattern:
 - **SigmaOS-kernel-minix Core**: Provides SigmaOS-kernel-minix support, SigmaOS-kernel-minix management, and SigmaOS-kernel-minix tracking
 - **Management**: Supports SigmaOS-kernel-minix management, SigmaOS-kernel-minix configuration, and SigmaOS-kernel-minix lifecycle
 - **Tracking**: Supports SigmaOS-kernel-minix status, SigmaOS-kernel-minix tracking, and SigmaOS-kernel-minix lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-kernel-minix follows a SigmaOS-kernel-minix pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-kernel-minix by given configuration
--  - Register a SigmaOS-kernel-minix by given name
--  - Get SigmaOS-kernel-minix status and SigmaOS-kernel-minix availability
--  - Track SigmaOS-kernel-minix management and SigmaOS-kernel-minix tracking
+- Manage a SigmaOS-kernel-minix by given configuration
+- Register a SigmaOS-kernel-minix by given name
+- Get SigmaOS-kernel-minix status and SigmaOS-kernel-minix availability
+- Track SigmaOS-kernel-minix management and SigmaOS-kernel-minix tracking
 - Error types for SigmaOS-kernel-minix failure scenarios or unsupported SigmaOS-kernel-minix types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-kernel-minix init, SigmaOS-kernel-minix management)
 3. **Assert**: Verify the expected SigmaOS-kernel-minix results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-kernel-minix initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-kernel-minix failure scenarios
 - Unit tests provided for SigmaOS-kernel-minix management and configuration
