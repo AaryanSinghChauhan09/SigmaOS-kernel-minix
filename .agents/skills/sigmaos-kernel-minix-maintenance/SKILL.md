@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-minix-maintenance
-description: Maintain SigmaOS-kernel-minix (system): Minix 3 multiserver and reincarnation server integration for SigmaOS
+description: "Maintain SigmaOS-kernel-minix (system): Minix 3 multiserver and reincarnation server integration for SigmaOS"
 ---
 
 # SigmaOS-kernel-minix Maintenance & Parity Skill
