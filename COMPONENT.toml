@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-kernel-minix"
 description = "Minix 3 multiserver and reincarnation server integration for SigmaOS"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 1
 
